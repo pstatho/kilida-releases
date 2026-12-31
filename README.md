@@ -1,9 +1,10 @@
 # Kilida releases
 
-Test builds of the Kilida Windows agent. These builds have no code signature yet. From 0.3.0 the agent updates itself, and only to releases signed with the Kilida release key.
+Test builds of the Kilida Windows agent. From 0.5.0 the builds are signed by Crestline IT Services Inc.; earlier ones have no code signature. From 0.3.0 the agent updates itself, and only to releases signed with the Kilida release key.
 
 | Version | Download | SHA-256 |
 | --- | --- | --- |
+| 0.5.0 | [Kilida.Agent-0.5.0.zip](https://github.com/pstatho/kilida-releases/raw/main/agent/Kilida.Agent-0.5.0.zip) | `cf76431b593bcad8581284d2dd537c8b0e69021c58b9aa85aae59c54e56522ae` |
 | 0.4.0 | [Kilida.Agent-0.4.0.zip](https://github.com/pstatho/kilida-releases/raw/main/agent/Kilida.Agent-0.4.0.zip) | `e05264a457a63434edce4c3d160491786a2ebb3e870ddab22330f1b341ad6279` |
 | 0.3.1 | [Kilida.Agent-0.3.1.zip](https://github.com/pstatho/kilida-releases/raw/main/agent/Kilida.Agent-0.3.1.zip) | `cbf3bb391a24436822229672249de576e0bd556ce062950ef63aa1400cb08eea` |
 | 0.3.0 | [Kilida.Agent-0.3.0.zip](https://github.com/pstatho/kilida-releases/raw/main/agent/Kilida.Agent-0.3.0.zip) | `26f06ee77c053b9a16c20b8cf14e47cbcd784df7b7ac87923342e5a196901800` |

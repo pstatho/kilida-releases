@@ -4,6 +4,7 @@ Test builds of the Kilida Windows agent. These builds have no code signature yet
 
 | Version | Download | SHA-256 |
 | --- | --- | --- |
+| 0.4.0 | [Kilida.Agent-0.4.0.zip](https://github.com/pstatho/kilida-releases/raw/main/agent/Kilida.Agent-0.4.0.zip) | `e05264a457a63434edce4c3d160491786a2ebb3e870ddab22330f1b341ad6279` |
 | 0.3.1 | [Kilida.Agent-0.3.1.zip](https://github.com/pstatho/kilida-releases/raw/main/agent/Kilida.Agent-0.3.1.zip) | `cbf3bb391a24436822229672249de576e0bd556ce062950ef63aa1400cb08eea` |
 | 0.3.0 | [Kilida.Agent-0.3.0.zip](https://github.com/pstatho/kilida-releases/raw/main/agent/Kilida.Agent-0.3.0.zip) | `26f06ee77c053b9a16c20b8cf14e47cbcd784df7b7ac87923342e5a196901800` |
 | 0.2.0 | [Kilida.Agent-0.2.0.zip](https://github.com/pstatho/kilida-releases/raw/main/agent/Kilida.Agent-0.2.0.zip) | `1f0e2ec4973c2695bb2f76c171967d10b1289392b741ea545b142e0b97f9f3f2` |
